@@ -5,3 +5,4 @@ rt_df$gender <- factor(rt_df$gender, levels = c("M", "F", "N"), labels = c("Male
 
 # Analysis
 mean(rt_df$rt)
+rt_f_df <- rt_df[rt_df$gender == "Female",]
